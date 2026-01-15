@@ -1,5 +1,20 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+I am a motivated Cloud & DevOps Engineering aspirant with a strong foundation in Java, cloud computing, and system design, currently focused on becoming an industry-ready Cloud DevOps Engineer.
+I have hands-on experience building and deploying projects on AWS, working with Docker, Linux, and CI/CD concepts, and developing backend applications using Java and Python. I am particularly interested in cloud architecture, automation, and AI-driven systems, and I enjoy translating theoretical concepts into practical, real-world solutions.
+
+Currently, I am:
+Strengthening my AWS, DevOps, and system design skills
+Practicing Data Structures & Algorithms (DSA) using Python
+Building end-to-end cloud-native and AI-integrated projects
+Preparing for Cloud/DevOps internship and entry-level roles
+I value clean architecture, scalable design, and continuous learning, and I am always eager to collaborate on meaningful tech projects.
+
+🔧 Skills & Technologies
+Cloud: AWS (EC2, S3, IAM, VPC, Lambda, DynamoDB, Route53)
+DevOps: Docker, Git, Linux, CI/CD fundamentals
+Programming: Java, Python
+AI & Tools: Google GenAI, AWS Rekognition
+Core CS: DSA, OS basics, Networking, OOP
 
 
 ## 🌐 Socials:
